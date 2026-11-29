@@ -1,6 +1,6 @@
 ---
 name: roblox-dev-skill
-description: Use for Roblox, Luau, or Roblox Studio work: scripting, architecture, networking, persistence, security, UI, performance, assets, migration, monetization, or Studio MCP. Read only the reference needed for the task.
+description: Use for Roblox, Luau, or Roblox Studio work: scripting, architecture, networking, persistence, security, UI, performance, assets, migration, or Studio MCP. Read only the reference needed for the task.
 ---
 
 # Roblox development

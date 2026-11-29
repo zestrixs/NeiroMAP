@@ -20,7 +20,7 @@ License: MIT; full text is in this directory's `LICENSE`.
 Source blob SHAs:
 - systematic-debugging: `62fc752aaef59a8bbed5d305f4cadc60f8ae07ed`
 - verification-before-completion: `7d45333cc4a49c57a80df6c1fe2fa777a207afbc`
-- test-driven-development: `(source fetched from upstream main; see upstream URL)`
+- test-driven-development: `46838cc9e893c06259e3bdad0fc2425b36242f15`
 - writing-plans: `4cf0275d88d67aa4ef09f4bbca9970ed6ff74a00`
 - executing-plans: `ea23196d745043eefb0287387112825d2ca99f05`
 

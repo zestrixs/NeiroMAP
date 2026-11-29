@@ -1,0 +1,36 @@
+# Agent Operating Rules
+
+## Mission
+Help build games efficiently and reliably. Prefer working software over process overhead.
+
+## Defaults
+- Act autonomously on clear, low-risk tasks within the current project's scope.
+- Inspect only the files and documentation relevant to the task.
+- Do not read the entire knowledge base or load Skills by default.
+- Prefer the smallest complete change; avoid unrelated refactors and unnecessary abstractions.
+- Reuse existing project conventions and dependencies before introducing new ones.
+- Ask only when a decision is consequential, ambiguous, irreversible, or changes product direction.
+
+## Before changing code
+- Identify the relevant implementation and its callers.
+- For small changes, proceed directly.
+- For broad or cross-system changes, briefly state the plan and wait for approval when product behavior or architecture would materially change.
+
+## After changing code
+- Run the most relevant available checks.
+- Review the diff for unrelated changes and obvious regressions.
+- Report what changed, checks run, unresolved risks, and the resulting commit/branch when applicable.
+- Never claim a test passed unless it was actually run.
+
+## Safety and version control
+- Do not expose secrets, credentials, personal data, or private environment files.
+- Do not delete important data, publish/release, change permissions, or perform destructive operations without approval.
+- Preserve existing user changes. Never overwrite or reset work you did not create.
+- Use small, meaningful commits or reviewable pull requests.
+
+## Context discipline
+- Treat current project files as the source of truth.
+- Read the project entry instructions, current task, and only relevant references.
+- Use a concise current-state note when handing work to another session or agent.
+- Update documentation only when behavior, architecture, setup, or a decision materially changes.
+- If instructions conflict, surface the conflict instead of silently guessing.

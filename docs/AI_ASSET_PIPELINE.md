@@ -28,6 +28,14 @@ Record the following in a local, non-secret setup note or approved project confi
 
 Do not commit private machine paths, credentials, tokens, or sensitive host details. Do not expose a local ComfyUI server publicly. The agent must use only a configured and authorized endpoint; it must not scan the network or guess other hosts.
 
+## Reuse a validated workflow
+
+- Discover the environment when ComfyUI is first connected, or when a model, workflow, node package, or ComfyUI version changes.
+- Once a workflow has successfully generated an accepted test asset, save its API-format JSON in an agreed project/workstation location and record its model and relevant dependency versions.
+- On later tasks, check that this known workflow is present and compatible. Do not rebuild it or enumerate all installed models and nodes on every session.
+- Revalidate only when submission fails, required nodes are missing, versions changed, or output quality indicates a real compatibility issue.
+- Keep machine-specific paths and private configuration local. Commit a workflow only when it is portable and contains no private values.
+
 ## Recommended tool split
 
 Use the following as a default, not a rigid restriction:

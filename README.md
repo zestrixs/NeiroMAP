@@ -114,7 +114,7 @@ This is an evolving foundation, not a finished all-in-one game-development platf
 
 ## Further reading
 
-- [OpenCode instructions](https://opencode.ai/docs/rules/)
+- [OpenCode instructions](https://opencode.ai/docs/instructions/)
 - [OpenCode Skills](https://opencode.ai/docs/skills/)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Development workflow](docs/WORKFLOW.md)

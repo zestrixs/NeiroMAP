@@ -34,7 +34,6 @@ Do not load all references. Select only the one or two relevant files from this 
 | Profiling, memory, streaming, runtime performance | `references/performance-optimization.md` |
 | GUI, HUD, menus, responsive UI | `references/ui-systems.md` |
 | Deprecated APIs and incremental migration | `references/legacy-migration.md` |
-| Game passes, developer products, monetization | `references/monetization.md` |
 | Models, meshes, place files, asset import/export | `references/file-formats-and-assets.md` |
 | Plugins, engine limits, HttpService | `references/studio-plugins-and-limits.md` |
 | Studio MCP tools and built-in `rbx-*` skills | `references/mcp-integration.md` |

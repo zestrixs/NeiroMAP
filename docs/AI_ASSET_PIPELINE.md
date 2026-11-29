@@ -28,6 +28,23 @@ Record the following in a local, non-secret setup note or approved project confi
 
 Do not commit private machine paths, credentials, tokens, or sensitive host details. Do not expose a local ComfyUI server publicly. The agent must use only a configured and authorized endpoint; it must not scan the network or guess other hosts.
 
+## Recommended tool split
+
+Use the following as a default, not a rigid restriction:
+
+| Asset or task | Preferred route | Reason |
+|---|---|---|
+| Key art, large illustrations, detailed scenes, environment backdrops, character concepts | GPT image generation, when agent-accessible | Better suited to complex composition and deliberate visual direction |
+| Simple icons, buttons, badges, small props, compact decorative assets | Local ComfyUI, when its workflow fits | Suitable for small, bounded generations without spending GPT image-generation capacity |
+| Variations of an already approved style | ComfyUI for a small batch; GPT when the variation needs substantial redesign | Reuse a known visual direction where practical |
+| UI layout, text, interactive controls, simple geometry and basic effects | Game code / engine-native tools | These are usually more reliable and editable as implementation than as flat images |
+
+For a mixed task, GPT may establish or refine the visual reference, while ComfyUI produces a limited number of small assets that follow it. This is optional: do not add a second generation stage unless it improves the result.
+
+The local machine may generate more slowly than a hosted image service. Therefore, do not assume ComfyUI is the cheapest option in total time, do not send complex or large jobs there by default, and stop repeated low-value retries. Choose the route that gives an acceptable result with the least wasted time and resources.
+
+GPT image generation must be available through an integration the agent can actually use. A ChatGPT subscription does not automatically grant OpenCode access to ChatGPT's image tools or unlimited generations; verify the configured route and its limits. If no approved GPT integration is available, report that constraint and use the best available alternative.
+
 ## Agent behavior
 
 When a task requires visual assets:

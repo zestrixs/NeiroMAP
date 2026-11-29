@@ -55,18 +55,21 @@ There are two different questions. Do not mix them into one result.
 
 ### A. Does the Framework help?
 
-Compare the **same model** in two conditions:
+Compare the **same model** in controlled conditions. For more diagnostic detail, use three runs:
 
-| Condition | Setup |
-|---|---|
-| Baseline | Experimental Mode, clean environment, no NeiroMAP |
-| Framework-assisted | Production Mode, same task and model, with the relevant NeiroMAP guidance |
+| Condition | Setup | What it isolates |
+|---|---|---|
+| Baseline | Experimental Mode, clean environment, no NeiroMAP | Model performance without the Framework |
+| Rules only | Same task with the compact root `AGENTS.md`; no optional Skills or unrelated Framework docs | Overhead and effect of baseline instructions |
+| Full relevant Framework | Same task with `AGENTS.md` and only Skills/references triggered by that task | Added value and cost of task-relevant guidance |
 
-Keep the task, source materials, model version, reasoning settings, available tools, permissions, and resource budget as close as possible. The Framework's instructions and relevant Skills are the intentional difference.
+Keep the task scope, source materials, model version, reasoning settings, available tools, permissions, and resource budget as close as possible. The Framework's instructions and relevant Skills are the intentional differences. Do not give one run extra work such as first-time tool setup, repository exploration, asset redesign, or documentation unless the same work is required in every condition.
+
+Separate one-time setup from routine task cost. If a validated ComfyUI workflow or other tool configuration is already available in normal production, either provide the same prepared setup to every condition or report setup cost separately. Do not charge workflow creation to only one side of an A/B test.
 
 ### B. Which model performs better?
 
-Compare models within the **same mode**. Give each model the same prompt, context package, tools, permissions, settings where comparable, and budget. Record model/version and any settings that cannot be matched.
+Compare models within the same mode. Give each model the same prompt, context package, tools, permissions, settings where comparable, and budget. Record model/version and any settings that cannot be matched.
 
 Do not compare one model in Experimental Mode against another model in Production Mode and call it a model comparison: that changes two variables at once.
 
@@ -76,14 +79,17 @@ For each run, record a compact experiment card:
 
 - Experiment ID and date.
 - Question being tested: Framework impact or model comparison.
-- Mode: Experimental or Production.
+- Mode/condition: Baseline, Rules only, or Full relevant Framework.
 - Exact prompt and hash/version of supplied files.
 - Model name/version and relevant settings.
 - Tool access, permissions, network access, and environment.
 - Time, token/usage budget, and number of attempts, if available.
+- Input, output, cache-read, and tool-call counters separately when available; retain the UI's displayed usage as a separate metric if its definition differs.
 - Output artifact and the checks actually performed.
 - Evaluation rubric and score, preferably assessed without knowing which condition produced the output.
 - Isolation status and any deviations from the protocol.
+
+Do not add cache-read counters to fresh input/output totals unless the provider's documented accounting says to do so. Different interfaces may display different usage definitions; report the source and definition rather than silently reconciling them.
 
 For stochastic tasks, repeat runs where practical. One successful or failed attempt is an anecdote, not strong evidence. Use the same scoring rubric for every condition and distinguish objective checks from subjective ratings.
 

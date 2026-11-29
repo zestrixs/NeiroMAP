@@ -8,6 +8,7 @@ Build reliable, enjoyable games with as little process overhead as practical.
 - Inspect only relevant files; do not scan the whole repository or knowledge base without a reason.
 - Load a Skill only when its task description matches. Never read all Skills by default; see `.agents/skills/README.md` for the short index.
 - Treat Skills as conditional guidance, not mandatory ceremony. Follow their stated triggers and exceptions.
+- Treat the active local checkout as the working source of truth. Do not fetch the Framework repository, browse unrelated branches/PRs, or reread remote copies when the needed files are already available locally. Use GitHub when the task actually requires a remote operation or the local state is insufficient.
 - Prefer the smallest complete change. Reuse project conventions and dependencies; avoid unrelated refactors and needless abstractions.
 - Handle small tasks directly. For broad, risky, or architecture-changing work, give a brief plan and get approval for consequential decisions.
 - Ask only when information or approval is genuinely necessary.

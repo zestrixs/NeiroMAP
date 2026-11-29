@@ -51,7 +51,6 @@ The routing `SKILL.md` was shortened for this studio's workflow and context effi
 - `references/performance-optimization.md`: `290aa0257311876061188e7249c2303d6e67721a`
 - `references/ui-systems.md`: `c0b7095458de7894b255e862e3c62553f2348260`
 - `references/legacy-migration.md`: `7acadb5d34967e708d037e777cc0d9e5e26d7ff7`
-- `references/monetization.md`: `56f67d8b1e713815fcb9bcfc5133a0cec425a504`
 - `references/file-formats-and-assets.md`: `adadc5c987e82fb95ade9d32d4c177ed932b04b3`
 - `references/studio-plugins-and-limits.md`: `d770b4ce305a3c19390653d0f3b40bdd6a9148e0`
 - `references/worked-examples.md`: `e5eb074dd4da407bf75a1a05b4758ef2801e4b5c`

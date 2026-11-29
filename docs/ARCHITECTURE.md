@@ -23,10 +23,10 @@ Keep core guidance tool-agnostic. Add an adapter only when a real tool requires 
 ## Context loading
 Use progressive disclosure:
 - Always: short root instructions and the active task.
-- As needed: relevant project docs, code, tests, and one or more Skills.
+- As needed: relevant project docs, code, tests, and one or more Skills from `.agents/skills/`.
 - Rarely: historical decisions, broad research, archived material.
 
-Never load every Skill or every document by default. Link to detailed references rather than copying them into multiple places.
+Never load every Skill or every document by default. See `.agents/skills/README.md` for the Skill catalog. Link to detailed references rather than copying them into multiple places.
 
 ## Complexity budget
 Add a process, Skill, dependency, or document only when it solves a demonstrated recurring problem or materially reduces risk. Prefer deleting or simplifying unused process over expanding it. Measure the system by delivery speed, quality, rework, reliability, and resource use—not document or Skill count.

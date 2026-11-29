@@ -45,6 +45,19 @@ Try a bounded request, for example:
 
 Then give the agent a real task. It should inspect relevant files, make the smallest complete change, run appropriate checks, and report what it actually verified.
 
+## Operating modes
+
+NeiroMAP separates clean model experiments from real game production:
+
+- **Experimental Mode:** no NeiroMAP instructions, Skills, templates, workflows, project memory, or hidden project context. Use an isolated clean workspace and identical conditions when comparing models.
+- **Production Mode:** use NeiroMAP instructions, relevant Skills, game-specific GDD and technical documentation, and appropriate quality checks to build the game.
+
+For a fair test of the Framework, compare the same model and task with and without NeiroMAP while keeping tools, settings, context package, and resource budget as consistent as possible. For a fair model comparison, keep the mode and conditions the same and change only the model.
+
+A separate directory alone does not guarantee isolation: check parent folders, global agent instructions, Skills, memory, and connected knowledge sources. If isolation cannot be verified, label the run accordingly.
+
+See [Operating Modes](docs/OPERATING_MODES.md) for the full rules and experiment protocol.
+
 ## Using the framework in a separate game project
 
 Keep each game's code, assets, tests, and game-specific documentation in that game's own Git repository. This framework remains the shared source for reusable rules, workflows, and Skills.

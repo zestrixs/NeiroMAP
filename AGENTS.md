@@ -24,6 +24,13 @@ Help build games efficiently and reliably. Prefer working software over process 
 - Report what changed, checks run, unresolved risks, and the resulting commit/branch when applicable.
 - Never claim a test passed unless it was actually run.
 
+## Product quality
+- Optimize for a complete, usable game experience, not merely code that runs. Respect the task's intended player experience and the project's approved design.
+- Make gameplay and interactions understandable, responsive, and consistent. Keep UI readable and visual assets/style coherent with the project.
+- Finish the requested scope: avoid dead controls, fake functionality, and unexplained placeholders. Clearly label anything intentionally deferred.
+- Choose simple, maintainable solutions appropriate to the project's scale; consider performance on the stated target devices.
+- Verify the important player-facing flows, not just syntax or build success. Fix clear defects found within scope; report anything that remains.
+
 ## Safety and version control
 - Do not expose secrets, credentials, personal data, or private environment files.
 - Do not delete important data, publish/release, change permissions, or perform destructive operations without approval.

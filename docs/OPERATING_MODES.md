@@ -45,6 +45,7 @@ Production may use:
 - Planning and implementation workflows appropriate to task complexity.
 - Code, integration, functional, visual, and performance checks as relevant.
 - Git checkpoints, review, rollback, and concise handoffs.
+- Optional image generation through a configured local service such as ComfyUI, using the `ai-asset-pipeline` Skill when relevant. This is not required for Production Mode and must not be assumed available.
 
 Production is not constrained to the minimal inputs of an isolated model experiment. Its goal is a reliable game-development result, not a raw capability measurement.
 

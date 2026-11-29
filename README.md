@@ -50,7 +50,7 @@ Then give the agent a real task. It should inspect relevant files, make the smal
 NeiroMAP separates clean model experiments from real game production:
 
 - **Experimental Mode:** no NeiroMAP instructions, Skills, templates, workflows, project memory, or hidden project context. Use an isolated clean workspace and identical conditions when comparing models.
-- **Production Mode:** use NeiroMAP instructions, relevant Skills, game-specific GDD and technical documentation, and appropriate quality checks to build the game.
+- **Production Mode:** use NeiroMAP instructions, relevant Skills, game-specific GDD and technical documentation, and appropriate quality checks to build the game. When a configured image-generation service is available, agents may use it for approved visual assets.
 
 For a fair test of the Framework, compare the same model and task with and without NeiroMAP while keeping tools, settings, context package, and resource budget as consistent as possible. For a fair model comparison, keep the mode and conditions the same and change only the model.
 
@@ -97,10 +97,11 @@ Open the game repository's root directory in your coding agent. Project instruct
 | `docs/ARCHITECTURE.md` | System boundaries and sources of truth |
 | `docs/WORKFLOW.md` | Task-sized development and verification workflow |
 | `docs/RESOURCE_EFFICIENCY.md` | Guidance for focused context and lower avoidable resource use |
+| `docs/AI_ASSET_PIPELINE.md` | Optional workflow for generating game visuals through configured local image-generation tools such as ComfyUI |
 | `templates/CURRENT_STATE.md` | Compact handoff template for continuing work across sessions |
 | `.agents/skills/THIRD_PARTY_NOTICES.md` | Upstream sources, licenses, and adaptation notes |
 
-Start with the [Skills catalog](.agents/skills/README.md) to see what is available and when each Skill applies.
+Start with the [Skills catalog](.agents/skills/README.md) to see what is available and when each Skill applies. For optional local image generation through ComfyUI, see the [AI Asset Pipeline](docs/AI_ASSET_PIPELINE.md).
 
 ## How to work with it
 
@@ -123,7 +124,7 @@ The framework helps reduce avoidable context and tool usage; it cannot increase 
 
 ## Status and limitations
 
-This is an evolving foundation, not a finished all-in-one game-development platform. It does not currently provide an installer, automatic synchronization into game repositories, guaranteed access to Roblox Studio, or automatic testing infrastructure. Use the tools available in your environment and verify platform-specific details against current official documentation.
+This is an evolving foundation, not a finished all-in-one game-development platform. It does not currently provide an installer, automatic synchronization into game repositories, guaranteed access to Roblox Studio, automatic testing infrastructure, or a bundled image-generation service. ComfyUI and local image models are optional workstation capabilities and require a configured integration. Use the tools available in your environment and verify platform-specific details against current official documentation.
 
 ## Further reading
 

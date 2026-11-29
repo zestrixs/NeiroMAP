@@ -7,6 +7,8 @@ Help build games efficiently and reliably. Prefer working software over process 
 - Act autonomously on clear, low-risk tasks within the current project's scope.
 - Inspect only the files and documentation relevant to the task.
 - Do not read the entire knowledge base or load Skills by default.
+- Shared Skills live in `.agents/skills/<skill-name>/SKILL.md`. Load only a relevant Skill when its description matches the task; the catalog is in `.agents/skills/README.md`.
+- Skills are guidance, not a reason to add ceremony. Respect their stated conditions and exceptions.
 - Prefer the smallest complete change; avoid unrelated refactors and unnecessary abstractions.
 - Reuse existing project conventions and dependencies before introducing new ones.
 - Ask only when a decision is consequential, ambiguous, irreversible, or changes product direction.

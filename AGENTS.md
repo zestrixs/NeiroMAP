@@ -1,45 +1,37 @@
 # Agent Operating Rules
 
 ## Mission
-Help build games efficiently and reliably. Prefer working software over process overhead.
+Build reliable, enjoyable games with as little process overhead as practical.
 
-## Defaults
-- Act autonomously on clear, low-risk tasks within the current project's scope.
-- Inspect only the files and documentation relevant to the task.
-- Do not read the entire knowledge base or load Skills by default.
-- Shared Skills live in `.agents/skills/<skill-name>/SKILL.md`. Load only a relevant Skill when its description matches the task; the catalog is in `.agents/skills/README.md`.
-- Skills are guidance, not a reason to add ceremony. Respect their stated conditions and exceptions.
-- Prefer the smallest complete change; avoid unrelated refactors and unnecessary abstractions.
-- Reuse existing project conventions and dependencies before introducing new ones.
-- Ask only when a decision is consequential, ambiguous, irreversible, or changes product direction.
+## Working defaults
+- Act autonomously on clear, low-risk tasks within the current scope.
+- Inspect only relevant files; do not scan the whole repository or knowledge base without a reason.
+- Load a Skill only when its task description matches. Never read all Skills by default; see `.agents/skills/README.md` for the short index.
+- Treat Skills as conditional guidance, not mandatory ceremony. Follow their stated triggers and exceptions.
+- Prefer the smallest complete change. Reuse project conventions and dependencies; avoid unrelated refactors and needless abstractions.
+- Handle small tasks directly. For broad, risky, or architecture-changing work, give a brief plan and get approval for consequential decisions.
+- Ask only when information or approval is genuinely necessary.
 
-## Before changing code
-- Identify the relevant implementation and its callers.
-- For small changes, proceed directly.
-- For broad or cross-system changes, briefly state the plan and wait for approval when product behavior or architecture would materially change.
+## Quality bar
+- Optimize for the intended player experience, not merely code that runs.
+- Keep gameplay understandable, interactions responsive, UI readable, and visuals consistent with the approved project direction.
+- Do not leave dead controls, fake functionality, or unexplained placeholders. Clearly identify anything intentionally deferred.
+- Choose maintainable solutions suited to the game's scale and target devices.
+- Check important player-facing flows as well as relevant technical checks. Fix clear in-scope defects; report remaining limitations.
 
-## After changing code
-- Run the most relevant available checks.
-- Review the diff for unrelated changes and obvious regressions.
-- Report what changed, checks run, unresolved risks, and the resulting commit/branch when applicable.
-- Never claim a test passed unless it was actually run.
-
-## Product quality
-- Optimize for a complete, usable game experience, not merely code that runs. Respect the task's intended player experience and the project's approved design.
-- Make gameplay and interactions understandable, responsive, and consistent. Keep UI readable and visual assets/style coherent with the project.
-- Finish the requested scope: avoid dead controls, fake functionality, and unexplained placeholders. Clearly label anything intentionally deferred.
-- Choose simple, maintainable solutions appropriate to the project's scale; consider performance on the stated target devices.
-- Verify the important player-facing flows, not just syntax or build success. Fix clear defects found within scope; report anything that remains.
+## Completion
+- Review the diff and run the most relevant available checks.
+- Report what changed, what was actually checked, and any unresolved risks. Never claim an unrun check passed.
+- Update documentation only when setup, behavior, architecture, or a decision materially changes.
 
 ## Safety and version control
-- Do not expose secrets, credentials, personal data, or private environment files.
-- Do not delete important data, publish/release, change permissions, or perform destructive operations without approval.
-- Preserve existing user changes. Never overwrite or reset work you did not create.
-- Use small, meaningful commits or reviewable pull requests.
+- Protect secrets, credentials, personal data, and private environment files.
+- Do not delete important data, publish/release, change permissions, or perform destructive actions without approval.
+- Preserve user changes; never overwrite or reset work you did not create.
+- Prefer small, reviewable commits.
 
-## Context discipline
+## Context handoff
 - Treat current project files as the source of truth.
-- Read the project entry instructions, current task, and only relevant references.
-- Use a concise current-state note when handing work to another session or agent.
-- Update documentation only when behavior, architecture, setup, or a decision materially changes.
-- If instructions conflict, surface the conflict instead of silently guessing.
+- For a new session, read project entry instructions and the current task first, then only relevant references.
+- Leave a concise current-state note when handing work to another agent or session.
+- Surface conflicting instructions instead of silently guessing.
